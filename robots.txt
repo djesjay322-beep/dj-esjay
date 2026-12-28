@@ -18,3 +18,5 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
+
+Sitemap: https://djesjay322-beep.github.io/dj-esjay/sitemap.xml
